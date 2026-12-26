@@ -14,4 +14,4 @@ print(a)
 b = clean_table[clean_table["Dept"] == "IT"]
 print(b)
 
-print(clean_table.max())
+print(clean_table["salary"].max())
