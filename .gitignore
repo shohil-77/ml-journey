@@ -1,0 +1,7 @@
+# Jupyter & Anaconda auto-generated folders
+.ipynb_checkpoints/
+anaconda_projects/
+
+# Python cache
+__pycache__/
+*.pyc
