@@ -6,4 +6,4 @@ Data & SQL
 Core Machine Learning (Training, evaluation, feature engineering)
 Deep Learning & AI (PyTorch, neural networks, transformers)
 
-It's 
+
